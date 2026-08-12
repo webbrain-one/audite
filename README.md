@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="assets/logo.png" alt="Audite" width="256" />
 </p>
@@ -37,6 +39,7 @@ Requires [XcodeGen](https://github.com/yonaskolb/XcodeGen) and Xcode 15.4+.
 ```bash
 brew install xcodegen
 xcodegen generate
+xcodebuild -resolvePackageDependencies -scheme Audite -configuration Debug -derivedDataPath build
 xcodebuild -scheme Audite -configuration Debug -derivedDataPath build build
 open build/Build/Products/Debug/Audite.app
 ```
